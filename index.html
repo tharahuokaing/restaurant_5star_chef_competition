@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5-Star Chef Competition - ភោជនីយដ្ឋាន ហួ កាំង</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div class="reg-card">
+
+      <!-- Language Switcher -->
+      <div class="lang-bar">
+        <button id="btn-km" class="lang-btn active" type="button" onclick="setLanguage('km')">ភាសាខ្មែរ</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLanguage('en')">English</button>
+      </div>
+
+      <!-- Header -->
+      <header class="hero-header">
+        <div class="badge">5-STAR CHEF CHALLENGE • FREE ENTRY</div>
+        <h1 class="main-title">
+          <span class="lang-km">ការប្រកួតស្វែងរកមេចុងភៅសម្រាប់ភោជនីយដ្ឋានផ្កាយ ៥</span>
+          <span class="lang-en hidden">5-Star Restaurant Head Chef Competition</span>
+        </h1>
+        <p class="sub-note">
+          <span class="lang-km">ចុះឈ្មោះឥឡូវនេះដោយឥតគិតថ្លៃ! អ្នកឈ្នះមានឱកាសគ្រប់គ្រងទាំង ៥ សាខា បន្ទាប់ពីពិធីមង្គលការរបស់ <strong>ហួកាំង ថារ៉ា</strong> និង <strong>ខេន លីដា</strong>!</span>
+          <span class="lang-en hidden">Register now for free! Winners can lead all 5 branches after the wedding of <strong>Huokaing Thara</strong> and <strong>Khen Lyda</strong>!</span>
+        </p>
+      </header>
+
+      <!-- Funny Chef Banner -->
+      <div class="funny-banner">
+        <p class="lang-km">🍳 <em>ព្រមាន៖</em> បើចៀនពងមាន់ហើយផ្ទះបាយនៅស្អាត ឬដាំបាយហើយមិនខ្លោចបាតឆ្នាំង សូមកុំភ្លេចដាក់ពាក្យ! កុំឱ្យតែយកអំបិលច្រឡំស្ករស ហើយស្រែកថា «ផ្អែមប្រៃជូរចត់» ដូចមង្គលការជិតចូលមកដល់ដែរ!</p>
+        <p class="lang-en hidden">🍳 <em>Warning:</em> If you can fry an egg without burning the smoke alarm or boil rice without turning the bottom into charcoal, apply now! Just don't swap salt for sugar and call it "wedding fusion."</p>
+      </div>
+
+      <!-- 5 Branches Overview -->
+      <section class="branches-box">
+        <h2 class="section-heading">
+          <span class="lang-km">សាខាទាំង ៥ នៃភោជនីយដ្ឋាន ហួ កាំង ផ្កាយ ៥</span>
+          <span class="lang-en hidden">All 5 Huokaing 5-Star Branches</span>
+        </h2>
+        <ul class="branch-list">
+          <li>
+            <span class="branch-tag">Branch 1 (Venue &amp; Wedding)</span>
+            <span class="lang-km">សាខាទី១ មុខកំពូល ខេត្តកណ្តាល (ទីតាំងប្រកួត និងពិធីមង្គលការ ហួកាំង ថារ៉ា &amp; ខេន លីដា)</span>
+            <span class="lang-en hidden">Branch 1: Mukh Kampul, Kandal Province (Competition &amp; Wedding Venue)</span>
+          </li>
+          <li>
+            <span class="branch-tag">Branch 2</span>
+            <span class="lang-km">សាខាទី២ បាភ្នំ ខេត្តព្រៃវែង</span>
+            <span class="lang-en hidden">Branch 2: Ba Phnom, Prey Veng Province</span>
+          </li>
+          <li>
+            <span class="branch-tag">Branch 3</span>
+            <span class="lang-km">សាខាទី៣ អូរស្មាច់ ខេត្តឧត្តរមានជ័យ</span>
+            <span class="lang-en hidden">Branch 3: O'Smach, Oddar Meanchey Province</span>
+          </li>
+          <li>
+            <span class="branch-tag">Branch 4</span>
+            <span class="lang-km">សាខាទី៤ ចំការលើ ខេត្តកំពង់ចាម</span>
+            <span class="lang-en hidden">Branch 4: Chamkar Leu, Kampong Cham Province</span>
+          </li>
+          <li>
+            <span class="branch-tag">Branch 5</span>
+            <span class="lang-km">សាខាទី៥ ស្ទោង ខេត្តកំពង់ធំ</span>
+            <span class="lang-en hidden">Branch 5: Stoung, Kampong Thom Province</span>
+          </li>
+        </ul>
+
+        <!-- Venue & Restaurant Quick Links -->
+        <div class="links-row">
+          <a href="https://maps.app.goo.gl/2fpsRhUnc438pgDR7" target="_blank" rel="noopener noreferrer" class="link-chip map-link">
+            📍 <span class="lang-km">ផែនទីសាខាមុខកំពូល (Google Map)</span><span class="lang-en hidden">Mukh Kampul Venue Map</span>
+          </a>
+          <a href="https://tharahuokaing.github.io/restaurant1/" target="_blank" rel="noopener noreferrer" class="link-chip site-link">
+            🍽️ <span class="lang-km">គេហទំព័រ ហួ កាំង 5 Star សាខាមុខកំពូល</span><span class="lang-en hidden">Huokaing 5 Star Branch 1 Site</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Registration Form -->
+      <form id="chef-reg-form" class="reg-form" onsubmit="submitChefRegistration(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="chef-name">
+              <span class="lang-km">ឈ្មោះពេញរបស់បេក្ខជន *</span>
+              <span class="lang-en hidden">Applicant Full Name *</span>
+            </label>
+            <input type="text" id="chef-name" placeholder="ឧ. សុខ ពិសិដ្ឋ / Sok Piseth" required />
+          </div>
+
+          <div class="form-group">
+            <label for="chef-phone">
+              <span class="lang-km">លេខទូរស័ព្ទ *</span>
+              <span class="lang-en hidden">Phone Number *</span>
+            </label>
+            <input type="tel" id="chef-phone" placeholder="012 345 678" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="chef-exp">
+              <span class="lang-km">បទពិសោធន៍ចម្អិនម្ហូប (ឆ្នាំ) *</span>
+              <span class="lang-en hidden">Cooking Experience (Years) *</span>
+            </label>
+            <input type="number" id="chef-exp" min="0" max="50" placeholder="3" required />
+          </div>
+
+          <div class="form-group">
+            <label for="target-branch">
+              <span class="lang-km">សាខាដែលចង់គ្រប់គ្រង / ប្រកួត *</span>
+              <span class="lang-en hidden">Preferred Branch *</span>
+            </label>
+            <select id="target-branch" required>
+              <option value="all-5">All 5 Branches / ទាំង ៥ សាខា</option>
+              <option value="branch-1-mukh-kampul">សាខាទី១ មុខកំពូល (ខេត្តកណ្តាល)</option>
+              <option value="branch-2-ba-phnom">សាខាទី២ បាភ្នំ (ខេត្តព្រៃវែង)</option>
+              <option value="branch-3-o-smach">សាខាទី៣ អូរស្មាច់ (ខេត្តឧត្តរមានជ័យ)</option>
+              <option value="branch-4-chamkar-leu">សាខាទី៤ ចំការលើ (ខេត្តកំពង់ចាម)</option>
+              <option value="branch-5-stoung">សាខាទី៥ ស្ទោង (ខេត្តកំពង់ធំ)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="signature-dish">
+            <span class="lang-km">ម្ហូបពិសេសប្រចាំខ្លួន (Signature Dish) *</span>
+            <span class="lang-en hidden">Signature Dish *</span>
+          </label>
+          <input type="text" id="signature-dish" placeholder="ឧ. អាម៉ុកត្រីឆ្លូញ ឬ បាយឆាផ្កាយ ៥" required />
+        </div>
+
+        <div class="form-group">
+          <label for="funny-pitch">
+            <span class="lang-km">ពាក្យសន្យាផ្ទាល់ខ្លួនមុនថ្ងៃមង្គលការ ហួកាំង ថារ៉ា &amp; ខេន លីដា</span>
+            <span class="lang-en hidden">Your Funny Chef Pledge Before the Wedding</span>
+          </label>
+          <textarea id="funny-pitch" rows="3" placeholder="ប្រាប់យើងថាហេតុអ្វីបានជាអ្នកស័ក្តិសមនឹងកាន់កាប់ចង្ក្រានទាំង ៥ សាខា..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          <span class="lang-km">ចុះឈ្មោះប្រកួតឥឡូវនេះ (ឥតគិតថ្លៃ 100%)</span>
+          <span class="lang-en hidden">Submit Free Registration Now</span>
+        </button>
+      </form>
+
+      <div id="form-feedback" class="feedback-box"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
