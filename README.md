@@ -1,6 +1,6 @@
 # restaurant_5star_chef_competition
 # 🍳 5-Star Chef Competition — ការប្រកួតស្វែងរកមេចុងភៅភោជនីយដ្ឋានផ្កាយ ៥
-> **ភោជនីយដ្ឋាន ហួ កាំង ផ្កាយ ៥ (Huokaing 5 Star Restaurant)**  
+> **ភោជនីយដ្ឋាន ហួ កាំង ផ្កាយ ៥ (ហួ កាំង 5 Star Restaurant)**  
 > **Venue & Wedding Location:** សាខាទី១ មុខកំពូល ខេត្តកណ្តាល (Mukh Kampul Branch, Kandal Province)
 
 ### 📢 សេចក្តីប្រកាសអំពីការប្រកួតស្វែងរកមេចុងភៅ
@@ -21,12 +21,12 @@
 * **គេហទំព័រ ហួ កាំង 5 Star សាខាមុខកំពូល:** https://tharahuokaing.github.io/restaurant1/
 
 ### 📢 Head Chef Competition Announcement
-Welcome aspiring and experienced chefs to the **5-Star Restaurant Head Chef Competition**. **Registration is 100% free.** After the upcoming wedding of **Huokaing Thara** and **Khen Lyda**, winning chefs will have the opportunity to manage and lead culinary operations across **all 5 Huokaing 5 Star Restaurant branches**.
+Welcome aspiring and experienced chefs to the **5-Star Restaurant Head Chef Competition**. **Registration is 100% free.** After the upcoming wedding of **Huokaing Thara** and **Khen Lyda**, winning chefs will have the opportunity to manage and lead culinary operations across **all 5 ហួ កាំង 5 Star Restaurant branches**.
 
 ### 🍳 Culinary Humor Note
 If you can fry an egg without setting off the smoke alarm or cook rice without scorching the pot, sign up now—just do not swap salt for sugar and call it a "wedding signature sauce."
 
-### 🏛️ All 5 Huokaing 5 Star Branches
+### 🏛️ All 5 ហួ កាំង 5 Star Branches
 1. **Branch 1: Mukh Kampul, Kandal Province** *(Competition &amp; Wedding Venue for Huokaing Thara &amp; Khen Lyda)*
 2. **Branch 2: Ba Phnom, Prey Veng Province**
 3. **Branch 3: O'Smach, Oddar Meanchey Province**
@@ -35,7 +35,7 @@ If you can fry an egg without setting off the smoke alarm or cook rice without s
 
 ### 🔗 Quick Links
 * **Mukh Kampul Venue Map:** https://maps.app.goo.gl/2fpsRhUnc438pgDR7
-* **Huokaing 5 Star Branch 1 Website:** https://tharahuokaing.github.io/restaurant1/
+* **ហួ កាំង 5 Star Branch 1 Website:** https://tharahuokaing.github.io/restaurant1/
 
 ## 📁 Project Structure
 * `index.html` — Bilingual (Khmer/English) competition registration page, 5-branch list, and venue/restaurant links.
